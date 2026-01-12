@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <title>Smart Health Tracker</title>
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header Section -->
+      <header>
+        <h1 style="display: flex; align-items: center; gap: 10px">
+          💪 Smart Health Tracker
+        </h1>
+        <button id="notifybtn" class="btn">Enable Reminders</button>
+      </header>
+
+      <!-- Dashboard Section -->
+      <section class="dashboard">
+        <div class="card glow">
+          <h2 id="stepcount">0</h2>
+          <p>Steps</p>
+        </div>
+        <div class="card glow">
+          <h2 id="watercount">0</h2>
+          <p>Water (ml)</p>
+        </div>
+        <div class="card glow">
+          <h2 id="exercisecount">0</h2>
+          <p>Exercise (min)</p>
+        </div>
+      </section>
+
+      <!-- Input Section -->
+      <section class="inputs">
+        <input type="number" id="stepInput" placeholder="Add Steps" />
+        <input type="number" id="waterInput" placeholder="Add Water (ml)" />
+        <input
+          type="number"
+          id="exerciseInput"
+          placeholder="Add Exercise (min)" />
+        <button id="addBtn" class="btn">Add Activity</button>
+      </section>
+
+      <!-- Chart Section -->
+      <section class="chartSection">
+        <canvas id="progressChart"></canvas>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
